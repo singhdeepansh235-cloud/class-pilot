@@ -1,0 +1,30 @@
+- main [ref=f3e3]:
+  - generic [ref=f3e4]:
+    - generic [ref=f3e6]:
+      - generic [ref=f3e11]: ClassPilot
+      - generic [ref=f3e12]: Workspace
+    - generic [ref=f3e13]:
+      - generic [ref=f3e14]:
+        - paragraph [ref=f3e20]: Welcome back
+        - heading "Sign in to ClassPilot" [level=2] [ref=f3e21]
+        - paragraph [ref=f3e22]: Pick up right where your team left off.
+      - generic [ref=f3e23]:
+        - button "Sign in" [ref=f3e24] [cursor=pointer]
+        - button "Create an institute" [ref=f3e25] [cursor=pointer]
+      - generic [ref=f3e26]:
+        - generic [ref=f3e27]:
+          - generic [ref=f3e28]: Work email
+          - textbox "Work email" [ref=f3e29]:
+            - /placeholder: you@institute.in
+        - generic [ref=f3e30]:
+          - generic [ref=f3e31]: Password
+          - generic [ref=f3e32]:
+            - textbox "Password" [ref=f3e33]:
+              - /placeholder: Enter your password
+            - button "Show password" [ref=f3e34] [cursor=pointer]
+        - button "Sign in to workspace" [ref=f3e38] [cursor=pointer]: Sign in
+      - paragraph [ref=f3e44]: Your institute workspace is private. Only your team’s signed-in accounts can access its information.
+    - paragraph [ref=f3e45]:
+      - text: Need a hand?
+      - link "Talk to our team" [ref=f3e46] [cursor=pointer]:
+        - /url: mailto:support@classpilot.in

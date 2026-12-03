@@ -1,0 +1,91 @@
+- generic [ref=f4e3]:
+  - complementary [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - generic [ref=f4e6]: ClassPilot
+      - button "Close menu" [ref=f4e12] [cursor=pointer]
+    - generic [ref=f4e16]:
+      - paragraph [ref=f4e17]: Your institute
+      - generic [ref=f4e18]:
+        - generic [ref=f4e19]: NS
+        - generic [ref=f4e20]:
+          - generic [ref=f4e21]: North Star Academy
+          - generic [ref=f4e22]: owner workspace
+    - generic [ref=f4e23]:
+      - paragraph [ref=f4e24]: Workspace
+      - generic [ref=f4e25]: Overview
+    - generic [ref=f4e32]:
+      - generic [ref=f4e33]:
+        - generic [ref=f4e34]:
+          - generic [aria-hidden] [ref=f4e35]: ✦
+          - generic [ref=f4e36]: A fresh start
+        - paragraph [ref=f4e37]: Your workspace is ready. Your team can sign in and get started.
+        - generic [ref=f4e38]: Institute set up
+      - generic [ref=f4e42]:
+        - generic [ref=f4e43]: AR
+        - generic [ref=f4e44]:
+          - generic [ref=f4e45]: Ananya Rao
+          - generic [ref=f4e46]: owner
+        - button "Sign out" [ref=f4e47] [cursor=pointer]
+  - generic [ref=f4e51]:
+    - banner [ref=f4e52]:
+      - generic [ref=f4e53]:
+        - button "Open navigation" [ref=f4e54] [cursor=pointer]
+        - paragraph [ref=f4e57]: Workspace / Overview
+      - generic [ref=f4e58]: AR
+    - main [ref=f4e60]:
+      - generic [ref=f4e61]:
+        - generic [ref=f4e62]:
+          - paragraph [ref=f4e63]: Good evening, Ananya ✳
+          - heading "Your institute, in sync." [level=1] [ref=f4e64]
+          - paragraph [ref=f4e65]: Here’s a clear view of what’s happening at North Star Academy.
+        - generic [ref=f4e66]: Workspace ready
+      - region "Institute overview" [ref=f4e69]:
+        - generic [ref=f4e70]:
+          - paragraph [ref=f4e75]: Students
+          - paragraph [ref=f4e76]: "124"
+          - paragraph [ref=f4e77]: Learners across your institute
+        - generic [ref=f4e78]:
+          - paragraph [ref=f4e82]: Classes today
+          - paragraph [ref=f4e83]: "8"
+          - paragraph [ref=f4e84]: On your teaching schedule
+        - generic [ref=f4e85]:
+          - paragraph [ref=f4e89]: Attendance
+          - paragraph [ref=f4e90]: 92%
+          - paragraph [ref=f4e91]: Today’s attendance rate
+      - generic [ref=f4e92]:
+        - generic [ref=f4e93]:
+          - generic [ref=f4e94]:
+            - heading "Today’s classes" [level=2] [ref=f4e95]
+            - paragraph [ref=f4e96]: Your daily teaching schedule
+          - generic [ref=f4e97]:
+            - heading "Your schedule is clear" [level=3] [ref=f4e101]
+            - paragraph [ref=f4e102]: Your institute’s schedule will show up here once classes are set up.
+          - generic [ref=f4e103]: All times shown in India Standard Time
+        - generic [ref=f4e107]:
+          - generic [ref=f4e108]:
+            - heading "Attendance snapshot" [level=2] [ref=f4e109]
+            - paragraph [ref=f4e110]: A quick look at today
+          - generic [ref=f4e111]:
+            - generic [ref=f4e114]:
+              - paragraph [ref=f4e115]: 92%
+              - paragraph [ref=f4e116]: present
+            - generic [ref=f4e117]:
+              - generic [ref=f4e118]:
+                - generic [ref=f4e120]: Present
+                - generic [ref=f4e121]: 92%
+              - generic [ref=f4e122]:
+                - generic [ref=f4e124]: Not recorded
+                - generic [ref=f4e125]: 8%
+          - generic [ref=f4e126]:
+            - generic [ref=f4e127]: Attendance tracking
+            - paragraph [ref=f4e132]: Once classes are underway, this view will help you follow each day’s attendance.
+      - generic [ref=f4e133]:
+        - generic [ref=f4e134]:
+          - heading "Workspace activity" [level=2] [ref=f4e135]
+          - paragraph [ref=f4e136]: Recent updates from your institute
+        - generic [ref=f4e141]:
+          - paragraph [ref=f4e142]: Your institute workspace is ready
+          - paragraph [ref=f4e143]: You’re signed in as Ananya Rao · owner
+      - generic [ref=f4e144]:
+        - generic [ref=f4e145]: ClassPilot helps your coaching institute run a little smoother.
+        - generic [ref=f4e146]: © 2026 ClassPilot
