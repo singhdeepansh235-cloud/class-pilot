@@ -131,5 +131,4 @@ Registration creates an owner. Owners can create admin and teacher accounts; adm
 Dashboard counters are intentionally zero until student, class, and attendance modules are added in later phases. Alembic owns the database schema; apply future schema changes with new revisions rather than `create_all` in the application.
 
 =======
-# class-pilot
->>>>>>> adb130aa2e6d531d659040a9a5dea911b0311111
+
