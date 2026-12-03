@@ -68,7 +68,7 @@ export default function AuthPage({ onAuthenticate }: AuthPageProps) {
             </div>
           </div>
         </div>
-        <div className="relative z-10 flex items-center justify-between text-xs text-emerald-50/55"><span>© 2026 ClassPilot</span><span>Built for coaching institutes in India</span></div>
+        <div className="relative z-10 flex items-center justify-between text-xs text-emerald-50/55"><span>© {new Date().getFullYear()} ClassPilot</span><span>Built for coaching institutes in India</span></div>
       </section>
 
       <section className="flex min-h-screen flex-col px-5 py-6 sm:px-10 lg:px-12 xl:px-20">

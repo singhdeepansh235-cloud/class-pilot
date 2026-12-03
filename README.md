@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ClassPilot — Phase 1
 
 ClassPilot is a multi-tenant SaaS starter for coaching institutes in India. Phase 1 provides institute owner registration, login, role-aware signed sessions, tenant-scoped API access, PostgreSQL configuration and a responsive dashboard.
@@ -66,11 +65,10 @@ Or start a local PostgreSQL 16 server and set `POSTGRES_USER`, `POSTGRES_PASSWOR
 ```powershell
 Set-Location .\backend
 py -3.12 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -e ".[dev]"
-alembic upgrade head
-uvicorn app.main:app --reload
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
+.\.venv\Scripts\alembic.exe upgrade head
+.\.venv\Scripts\uvicorn.exe app.main:app --reload
 ```
 
 The API is at `http://127.0.0.1:8000`. Interactive API documentation is at `http://127.0.0.1:8000/api/docs`; ReDoc is at `http://127.0.0.1:8000/api/redoc`; the OpenAPI JSON is at `http://127.0.0.1:8000/api/openapi.json`.
@@ -81,7 +79,7 @@ Open a second PowerShell window at the repository folder:
 
 ```powershell
 Set-Location .\frontend
-npm install
+npm ci
 npm run dev
 ```
 
@@ -89,11 +87,11 @@ Open `http://127.0.0.1:5173`. Vite proxies `/api` requests to the local FastAPI 
 
 ## Run automated tests
 
-Backend tests (activate the backend virtual environment first):
+Backend tests:
 
 ```powershell
 Set-Location .\backend
-python -m pytest
+.\.venv\Scripts\python.exe -m pytest
 ```
 
 Frontend tests:
@@ -129,6 +127,4 @@ Registration creates an owner. Owners can create admin and teacher accounts; adm
 - Secrets are read from environment variables. `.env` is ignored by Git; generate fresh values for every environment and do not commit them.
 
 Dashboard counters are intentionally zero until student, class, and attendance modules are added in later phases. Alembic owns the database schema; apply future schema changes with new revisions rather than `create_all` in the application.
-
-=======
 

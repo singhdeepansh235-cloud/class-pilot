@@ -110,7 +110,7 @@ export default function DashboardPage({ summary, onSignOut }: DashboardPageProps
             </div>
           </section>
 
-          <footer className="mt-8 flex flex-col items-center justify-between gap-2 pb-4 text-[11px] text-slate-400 sm:flex-row"><span>ClassPilot helps your coaching institute run a little smoother.</span><span>© 2026 ClassPilot</span></footer>
+          <footer className="mt-8 flex flex-col items-center justify-between gap-2 pb-4 text-[11px] text-slate-400 sm:flex-row"><span>ClassPilot helps your coaching institute run a little smoother.</span><span>© {new Date().getFullYear()} ClassPilot</span></footer>
         </main>
       </div>
     </div>
