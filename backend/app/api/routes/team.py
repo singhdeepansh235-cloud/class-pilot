@@ -28,7 +28,10 @@ def create_staff_user(
         )
     existing = db.scalar(select(User.id).where(User.email == str(payload.email)))
     if existing is not None:
-        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail="Email is already registered")
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT,
+            detail="Email is already registered",
+        )
 
     user = User(
         institute_id=current_user.institute_id,

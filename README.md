@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ClassPilot — Phase 1
 
 ClassPilot is a multi-tenant SaaS starter for coaching institutes in India. Phase 1 provides institute owner registration, login, role-aware signed sessions, tenant-scoped API access, PostgreSQL configuration and a responsive dashboard.
@@ -129,3 +130,6 @@ Registration creates an owner. Owners can create admin and teacher accounts; adm
 
 Dashboard counters are intentionally zero until student, class, and attendance modules are added in later phases. Alembic owns the database schema; apply future schema changes with new revisions rather than `create_all` in the application.
 
+=======
+# class-pilot
+>>>>>>> adb130aa2e6d531d659040a9a5dea911b0311111

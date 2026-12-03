@@ -1,0 +1,52 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e8]:
+      - generic [ref=e13]: ClassPilot
+      - generic [ref=e14]: Workspace
+    - generic [ref=e15]:
+      - generic [ref=e16]: Made for the people behind every good class
+      - heading "A little more room to focus on teaching." [level=1] [ref=e19]
+      - paragraph [ref=e20]: Bring your institute’s day into one calm, clear workspace — so the important things don’t get lost in the rush.
+      - generic [ref=e21]:
+        - generic [ref=e23]:
+          - paragraph [ref=e24]: YOUR INSTITUTE, AT A GLANCE
+          - paragraph [ref=e25]: A calmer start to every day
+        - generic [ref=e30]:
+          - generic [ref=e31]:
+            - paragraph [ref=e33]: "01"
+            - paragraph [ref=e34]: Classes
+          - generic [ref=e35]:
+            - paragraph [ref=e37]: "24"
+            - paragraph [ref=e38]: Students
+          - generic [ref=e39]:
+            - paragraph [ref=e41]: 92%
+            - paragraph [ref=e42]: Attendance
+    - generic [ref=e43]:
+      - generic [ref=e44]: © 2026 ClassPilot
+      - generic [ref=e45]: Built for coaching institutes in India
+  - generic [ref=e46]:
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - paragraph [ref=e54]: Welcome back
+        - heading "Sign in to ClassPilot" [level=2] [ref=e55]
+        - paragraph [ref=e56]: Pick up right where your team left off.
+      - generic [ref=e57]:
+        - button "Sign in" [ref=e58] [cursor=pointer]
+        - button "Create an institute" [ref=e59] [cursor=pointer]
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - generic [ref=e62]: Work email
+          - textbox "Work email" [ref=e63]:
+            - /placeholder: you@institute.in
+        - generic [ref=e64]:
+          - generic [ref=e65]: Password
+          - generic [ref=e66]:
+            - textbox "Password" [ref=e67]:
+              - /placeholder: Enter your password
+            - button "Show password" [ref=e68] [cursor=pointer]
+        - button "Sign in to workspace" [ref=e72] [cursor=pointer]: Sign in
+      - paragraph [ref=e78]: Your institute workspace is private. Only your team’s signed-in accounts can access its information.
+    - paragraph [ref=e79]:
+      - text: Need a hand?
+      - link "Talk to our team" [ref=e80] [cursor=pointer]:
+        - /url: mailto:support@classpilot.in
